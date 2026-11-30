@@ -26,9 +26,9 @@
 | 13 | [max-network/plugins](https://github.com/max-network/plugins) | 54 | 20 | 0 | 0 | **74** |
 | 14 | [max-network/hono-cms-core](https://github.com/max-network/hono-cms-core) | 51 | 17 | 0 | 0 | **68** |
 | 15 | [Max-Health-Inc/fhir-igs](https://github.com/Max-Health-Inc/fhir-igs) | 52 | 12 | 0 | 0 | **64** |
-| 16 | [quotentiroler/aegis](https://github.com/quotentiroler/aegis) | 34 | 0 | 0 | 0 | **34** |
-| 17 | [quotentiroler/netfault](https://github.com/quotentiroler/netfault) | 33 | 0 | 0 | 0 | **33** |
-| 18 | [LTplus-AG/ifc-lite](https://github.com/LTplus-AG/ifc-lite) | 10 | 10 | 11 | 0 | **31** |
+| 16 | [LTplus-AG/ifc-lite](https://github.com/LTplus-AG/ifc-lite) | 14 | 10 | 11 | 0 | **35** |
+| 17 | [quotentiroler/aegis](https://github.com/quotentiroler/aegis) | 34 | 0 | 0 | 0 | **34** |
+| 18 | [quotentiroler/netfault](https://github.com/quotentiroler/netfault) | 33 | 0 | 0 | 0 | **33** |
 | 19 | [Max-Health-Inc/openapi-ts-fetch](https://github.com/Max-Health-Inc/openapi-ts-fetch) | 22 | 3 | 0 | 0 | **25** |
 | 20 | [quotentiroler/blood-count-to-fhir](https://github.com/quotentiroler/blood-count-to-fhir) | 24 | 0 | 0 | 0 | **24** |
 | 21 | [quotentiroler/CactusRoute](https://github.com/quotentiroler/CactusRoute) | 23 | 0 | 0 | 0 | **23** |
