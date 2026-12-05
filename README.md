@@ -17,13 +17,13 @@
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 339 | 5 | 0 | 0 | **344** |
 | 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
 | 6 | [quotentiroler/Guido](https://github.com/quotentiroler/Guido) | 126 | 11 | 3 | 0 | **140** |
-| 7 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 96 | 9 | 9 | 0 | **114** |
+| 7 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 105 | 9 | 9 | 0 | **123** |
 | 8 | [Max-Health-Inc/config](https://github.com/Max-Health-Inc/config) | 78 | 32 | 2 | 0 | **112** |
 | 9 | [max-network/.github](https://github.com/max-network/.github) | 73 | 28 | 0 | 0 | **101** |
 | 10 | [max-network/brandc](https://github.com/max-network/brandc) | 72 | 23 | 4 | 0 | **99** |
 | 11 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 47 | 26 | 0 | 23 | **96** |
 | 12 | [quotentiroler/RalphMeter](https://github.com/quotentiroler/RalphMeter) | 70 | 2 | 16 | 0 | **88** |
-| 13 | [max-network/plugins](https://github.com/max-network/plugins) | 56 | 21 | 0 | 0 | **77** |
+| 13 | [max-network/plugins](https://github.com/max-network/plugins) | 63 | 24 | 0 | 0 | **87** |
 | 14 | [max-network/hono-cms-core](https://github.com/max-network/hono-cms-core) | 51 | 17 | 0 | 0 | **68** |
 | 15 | [Max-Health-Inc/fhir-igs](https://github.com/Max-Health-Inc/fhir-igs) | 52 | 12 | 0 | 0 | **64** |
 | 16 | [LTplus-AG/ifc-lite](https://github.com/LTplus-AG/ifc-lite) | 14 | 10 | 11 | 0 | **35** |
