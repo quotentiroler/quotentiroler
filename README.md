@@ -11,9 +11,9 @@
 <!-- contributions:start -->
 | # | Repository | Commits | PRs | Issues | Reviews | Total |
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
-| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,413 | 109 | 21 | 7 | **3,550** |
+| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,426 | 109 | 21 | 7 | **3,563** |
 | 2 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 423 | 36 | 20 | 0 | **479** |
-| 3 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 350 | 113 | 9 | 0 | **472** |
+| 3 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 354 | 115 | 9 | 0 | **478** |
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 342 | 6 | 0 | 0 | **348** |
 | 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
 | 6 | [quotentiroler/Guido](https://github.com/quotentiroler/Guido) | 137 | 14 | 3 | 0 | **154** |
@@ -35,8 +35,8 @@
 | 22 | [proxy-smart/plugins](https://github.com/proxy-smart/plugins) | 16 | 5 | 0 | 0 | **21** |
 | 23 | [Max-Health-Inc/openapi-py-fetch](https://github.com/Max-Health-Inc/openapi-py-fetch) | 16 | 4 | 0 | 0 | **20** |
 | 24 | [Max-Health-Inc/ig-tools](https://github.com/Max-Health-Inc/ig-tools) | 13 | 4 | 0 | 0 | **17** |
-| 25 | [quotentiroler/F1-AIC](https://github.com/quotentiroler/F1-AIC) | 13 | 0 | 0 | 0 | **13** |
-| 26 | [proxy-smart/.github](https://github.com/proxy-smart/.github) | 9 | 3 | 0 | 0 | **12** |
+| 25 | [proxy-smart/.github](https://github.com/proxy-smart/.github) | 11 | 4 | 0 | 0 | **15** |
+| 26 | [quotentiroler/F1-AIC](https://github.com/quotentiroler/F1-AIC) | 13 | 0 | 0 | 0 | **13** |
 | 27 | [quotentiroler/dry-codes-plugin](https://github.com/quotentiroler/dry-codes-plugin) | 11 | 0 | 0 | 0 | **11** |
 | 28 | [babelfhir-ts/parity-report](https://github.com/babelfhir-ts/parity-report) | 9 | 1 | 0 | 0 | **10** |
 | 29 | [mindee/doctr](https://github.com/mindee/doctr) | 4 | 4 | 1 | 0 | **9** |
