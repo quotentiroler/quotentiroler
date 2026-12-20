@@ -11,7 +11,7 @@
 <!-- contributions:start -->
 | # | Repository | Commits | PRs | Issues | Reviews | Total |
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
-| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,503 | 119 | 21 | 7 | **3,650** |
+| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,519 | 119 | 21 | 7 | **3,666** |
 | 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 361 | 118 | 9 | 0 | **488** |
 | 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 423 | 36 | 20 | 0 | **479** |
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 344 | 7 | 0 | 0 | **351** |
@@ -26,7 +26,7 @@
 | 13 | [quotentiroler/RalphMeter](https://github.com/quotentiroler/RalphMeter) | 70 | 2 | 16 | 0 | **88** |
 | 14 | [max-network/hono-cms-core](https://github.com/max-network/hono-cms-core) | 53 | 18 | 0 | 0 | **71** |
 | 15 | [Max-Health-Inc/fhir-igs](https://github.com/Max-Health-Inc/fhir-igs) | 54 | 14 | 0 | 0 | **68** |
-| 16 | [LTplus-AG/ifc-lite](https://github.com/LTplus-AG/ifc-lite) | 14 | 10 | 11 | 0 | **35** |
+| 16 | [LTplus-AG/ifc-lite](https://github.com/LTplus-AG/ifc-lite) | 14 | 10 | 12 | 0 | **36** |
 | 17 | [quotentiroler/aegis](https://github.com/quotentiroler/aegis) | 34 | 0 | 0 | 0 | **34** |
 | 18 | [quotentiroler/netfault](https://github.com/quotentiroler/netfault) | 33 | 0 | 0 | 0 | **33** |
 | 19 | [Max-Health-Inc/openapi-ts-fetch](https://github.com/Max-Health-Inc/openapi-ts-fetch) | 26 | 5 | 0 | 0 | **31** |
