@@ -11,7 +11,7 @@
 <!-- contributions:start -->
 | # | Repository | Commits | PRs | Issues | Reviews | Total |
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
-| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,519 | 119 | 21 | 7 | **3,666** |
+| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,519 | 120 | 21 | 7 | **3,667** |
 | 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 361 | 118 | 9 | 0 | **488** |
 | 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 423 | 36 | 20 | 0 | **479** |
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 344 | 7 | 0 | 0 | **351** |
@@ -21,8 +21,8 @@
 | 8 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 110 | 10 | 9 | 0 | **129** |
 | 9 | [max-network/.github](https://github.com/max-network/.github) | 87 | 35 | 0 | 0 | **122** |
 | 10 | [max-network/brandc](https://github.com/max-network/brandc) | 85 | 26 | 4 | 0 | **115** |
-| 11 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 47 | 26 | 0 | 24 | **97** |
-| 12 | [max-network/plugins](https://github.com/max-network/plugins) | 66 | 25 | 0 | 0 | **91** |
+| 11 | [max-network/plugins](https://github.com/max-network/plugins) | 77 | 30 | 0 | 0 | **107** |
+| 12 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 47 | 26 | 0 | 24 | **97** |
 | 13 | [quotentiroler/RalphMeter](https://github.com/quotentiroler/RalphMeter) | 70 | 2 | 16 | 0 | **88** |
 | 14 | [max-network/hono-cms-core](https://github.com/max-network/hono-cms-core) | 53 | 18 | 0 | 0 | **71** |
 | 15 | [Max-Health-Inc/fhir-igs](https://github.com/Max-Health-Inc/fhir-igs) | 54 | 14 | 0 | 0 | **68** |
