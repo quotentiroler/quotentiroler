@@ -11,8 +11,8 @@
 <!-- contributions:start -->
 | # | Repository | Commits | PRs | Issues | Reviews | Total |
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
-| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,636 | 123 | 21 | 7 | **3,787** |
-| 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 386 | 130 | 11 | 0 | **527** |
+| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,655 | 123 | 21 | 7 | **3,806** |
+| 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 390 | 133 | 11 | 0 | **534** |
 | 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 423 | 37 | 21 | 0 | **481** |
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 345 | 8 | 0 | 0 | **353** |
 | 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
