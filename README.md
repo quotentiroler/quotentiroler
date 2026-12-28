@@ -13,8 +13,8 @@
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
 | 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,655 | 123 | 21 | 7 | **3,806** |
 | 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 390 | 133 | 11 | 0 | **534** |
-| 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 423 | 37 | 21 | 0 | **481** |
-| 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 345 | 8 | 0 | 0 | **353** |
+| 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 445 | 40 | 21 | 0 | **506** |
+| 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 346 | 9 | 0 | 0 | **355** |
 | 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
 | 6 | [quotentiroler/Guido](https://github.com/quotentiroler/Guido) | 137 | 14 | 3 | 0 | **154** |
 | 7 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 128 | 14 | 10 | 0 | **152** |
