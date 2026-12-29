@@ -18,9 +18,9 @@
 | 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
 | 6 | [quotentiroler/Guido](https://github.com/quotentiroler/Guido) | 137 | 14 | 3 | 0 | **154** |
 | 7 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 128 | 14 | 10 | 0 | **152** |
-| 8 | [max-network/.github](https://github.com/max-network/.github) | 101 | 41 | 0 | 0 | **142** |
+| 8 | [max-network/.github](https://github.com/max-network/.github) | 103 | 42 | 0 | 0 | **145** |
 | 9 | [Max-Health-Inc/config](https://github.com/Max-Health-Inc/config) | 96 | 41 | 2 | 0 | **139** |
-| 10 | [max-network/brandc](https://github.com/max-network/brandc) | 86 | 28 | 4 | 0 | **118** |
+| 10 | [max-network/brandc](https://github.com/max-network/brandc) | 88 | 28 | 4 | 0 | **120** |
 | 11 | [max-network/plugins](https://github.com/max-network/plugins) | 77 | 30 | 0 | 0 | **107** |
 | 12 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 47 | 26 | 0 | 24 | **97** |
 | 13 | [quotentiroler/RalphMeter](https://github.com/quotentiroler/RalphMeter) | 70 | 2 | 16 | 0 | **88** |
