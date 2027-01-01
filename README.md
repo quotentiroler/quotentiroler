@@ -11,17 +11,17 @@
 <!-- contributions:start -->
 | # | Repository | Commits | PRs | Issues | Reviews | Total |
 |--:|:-----------|--------:|----:|-------:|--------:|------:|
-| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,689 | 124 | 21 | 7 | **3,841** |
+| 1 | [proxy-smart/proxy-smart](https://github.com/proxy-smart/proxy-smart) | 3,707 | 124 | 21 | 7 | **3,859** |
 | 2 | [Max-Health-Inc/shared-ui](https://github.com/Max-Health-Inc/shared-ui) | 390 | 133 | 11 | 0 | **534** |
 | 3 | [Max-Health-Inc/prefab](https://github.com/Max-Health-Inc/prefab) | 445 | 40 | 21 | 0 | **506** |
 | 4 | [Max-Health-Inc/elysia-mcp](https://github.com/Max-Health-Inc/elysia-mcp) | 346 | 9 | 0 | 0 | **355** |
-| 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 250 | 7 | 1 | 1 | **259** |
+| 5 | [quotentiroler/mcp-generator-4.x](https://github.com/quotentiroler/mcp-generator-4.x) | 261 | 7 | 1 | 1 | **270** |
 | 6 | [quotentiroler/Guido](https://github.com/quotentiroler/Guido) | 137 | 14 | 3 | 0 | **154** |
 | 7 | [Max-Health-Inc/mcp-http](https://github.com/Max-Health-Inc/mcp-http) | 128 | 14 | 10 | 0 | **152** |
 | 8 | [max-network/.github](https://github.com/max-network/.github) | 103 | 42 | 0 | 0 | **145** |
 | 9 | [Max-Health-Inc/config](https://github.com/Max-Health-Inc/config) | 96 | 41 | 2 | 0 | **139** |
 | 10 | [max-network/brandc](https://github.com/max-network/brandc) | 88 | 28 | 4 | 0 | **120** |
-| 11 | [max-network/plugins](https://github.com/max-network/plugins) | 77 | 31 | 0 | 0 | **108** |
+| 11 | [max-network/plugins](https://github.com/max-network/plugins) | 79 | 31 | 0 | 0 | **110** |
 | 12 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 47 | 26 | 0 | 24 | **97** |
 | 13 | [quotentiroler/RalphMeter](https://github.com/quotentiroler/RalphMeter) | 70 | 2 | 16 | 0 | **88** |
 | 14 | [max-network/hono-cms-core](https://github.com/max-network/hono-cms-core) | 57 | 20 | 0 | 0 | **77** |
